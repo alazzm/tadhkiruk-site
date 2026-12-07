@@ -94,3 +94,20 @@ ul { padding-inline-start: 22px; }
 .brand img { border-radius: 9px; display: block; }
 .brand .name { color: #fff; }
 .hero-logo { border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.25); margin-bottom: 14px; }
+
+/* Store buttons and social links (2026-12) */
+.stores { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+.store-btn {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  min-width: 168px; min-height: 56px; padding: 8px 22px;
+  border-radius: 14px; background: #fff; color: #17301a; text-decoration: none; line-height: 1.25;
+  box-shadow: 0 6px 18px rgba(0,0,0,.18);
+}
+.store-btn small { font-size: .78rem; color: #47574a; }
+.store-btn b { font-size: 1.12rem; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; }
+.store-btn:hover { background: #f4ecd9; }
+.hero .hero-note { margin-top: 14px; font-size: .92rem; color: #d5e3d1; }
+footer.site .social { margin: 12px 0 0; }
+footer.site .social span { color: var(--muted); }
+footer.site a { display: inline-block; padding: 10px 4px; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
