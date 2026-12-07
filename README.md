@@ -43,4 +43,4 @@ Current links:
 - Google Play: https://play.google.com/store/apps/details?id=com.tadhkiruk.app
 - YouTube: https://www.youtube.com/@tadhkiruk_app
 - TikTok: https://www.tiktok.com/@tadhkiruk.app
-- Instagram: https://www.instagram.com/tadhkiruk/
+- Instagram: https://www.instagram.com/tadhkiruk.app/
